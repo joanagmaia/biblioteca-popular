@@ -1,0 +1,27 @@
+{
+  "name": "biblioteca-popular",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@clerk/nuxt": "^1.13.24",
+    "@prisma/adapter-pg": "^7.4.1",
+    "@prisma/client": "^7.4.1",
+    "nuxt": "^4.3.1",
+    "pg": "^8.18.0",
+    "vue": "^3.5.28",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.16.0",
+    "dotenv": "^17.3.1",
+    "prisma": "^7.4.1",
+    "tsx": "^4.21.0"
+  }
+}
